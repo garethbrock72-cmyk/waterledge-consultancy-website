@@ -103,7 +103,7 @@ export default function Home() {
                 <span className="text-[#d4af37] mr-2">03</span>Evaluation
               </div>
               <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Quantifying personal exposures against EH40 WELs, BS EN 689, CONAW, COVAW statutory action/limit values and relevant guidance.
+                Quantifying personal exposures against workplace exposure limits & action values, applicable guidance and assess risk. Conduct air and biological sampling, measure noise & vibration levels or perform exposure modelling at the design stage.
               </p>
             </div>
 
@@ -112,7 +112,7 @@ export default function Home() {
                 <span className="text-[#d4af37] mr-2">04</span>Control
               </div>
               <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Applying the hierarchy of control—from elimination to personal protective equipment
+                Eliminate or reduce exposure to acceptable levels including ALARP. Apply the hierarchy of control - elimination, substitution, engineering, administrative and personal protective equipment (PPE)
               </p>
             </div>
 
