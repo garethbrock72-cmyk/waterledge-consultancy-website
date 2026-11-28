@@ -103,7 +103,7 @@ export default function Home() {
                 <span className="text-[#d4af37] mr-2">03</span>Evaluation
               </div>
               <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Quantifying personal exposures against EH40 WELs, BS EN 689, and statutory action values.
+                Quantifying personal exposures against EH40 WELs, BS EN 689, CONAW, COVAW statutory action/limit values and relevant guidance.
               </p>
             </div>
 
@@ -112,7 +112,7 @@ export default function Home() {
                 <span className="text-[#d4af37] mr-2">04</span>Control
               </div>
               <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Applying the hierarchy of control—from substitution and LEV engineering to safe systems.
+                Applying the hierarchy of control—from elimination to personal protective equipment
               </p>
             </div>
 
@@ -121,7 +121,7 @@ export default function Home() {
                 <span className="text-[#d4af37] mr-2">05</span>Confirmation
               </div>
               <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Verifying sustained control efficacy via 14-month TExT, biological monitoring, and review.
+                Verify that controls work and remain effective over time via ongoing monitoring, maintenance, inspections and operational audit.
               </p>
             </div>
 
