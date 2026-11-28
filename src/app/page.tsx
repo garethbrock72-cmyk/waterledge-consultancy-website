@@ -85,7 +85,7 @@ export default function Home() {
                 <span className="text-[#d4af37] mr-2">01</span>Anticipation
               </div>
               <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Foreseeing health hazards during process design, substance selection, and operational change.
+                Foreseeing health hazards during process design, substance selection, and operational change. Review new processes, materials and safety data sheets prior to implementation.
               </p>
             </div>
 
@@ -94,7 +94,7 @@ export default function Home() {
                 <span className="text-[#d4af37] mr-2">02</span>Recognition
               </div>
               <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Identifying chemical, physical, biological, and ergonomic stressors across exposure groups.
+                Spot hazards already present in the workplace. Identify chemical, physical, biological, and ergonomic stressors across exposure groups.
               </p>
             </div>
 
@@ -103,7 +103,7 @@ export default function Home() {
                 <span className="text-[#d4af37] mr-2">03</span>Evaluation
               </div>
               <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Quantifying personal exposures against workplace exposure limits & action values, applicable guidance and assess risk. Conduct air and biological sampling, measure noise & vibration levels or perform exposure modelling at the design stage.
+                Measure or estimate worker exposure and assess risk. Conduct air and biological sampling, measure noise & vibration levels and where applicable, perform exposure modelling at the design stage.
               </p>
             </div>
 
