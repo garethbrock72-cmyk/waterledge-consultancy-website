@@ -16,14 +16,21 @@ export default function Home() {
       {/* Navigation */}
       <header className="sticky top-0 z-50 bg-[#0c0d0e]/90 backdrop-blur-md border-b border-stone-800/80">
         <div className="max-w-6xl mx-auto px-6 h-24 flex items-center justify-between">
-          {/* Brand Wordmark */}
-          <div className="flex flex-col">
-            <span className="font-serif text-xl sm:text-2xl font-light tracking-[0.08em] text-stone-100 uppercase">
-              Waterledge
-            </span>
-            <span className="text-[10px] tracking-[0.3em] uppercase text-stone-400 font-medium">
-              Consultancy
-            </span>
+          {/* Brand Logo & Wordmark */}
+          <div className="flex items-center gap-4">
+            <img
+              src="/images/waterledge-logo.png"
+              alt="Waterledge Consultancy Logo"
+              className="h-12 w-12 object-contain"
+            />
+            <div className="flex flex-col">
+              <span className="font-serif text-xl sm:text-2xl font-light tracking-[0.08em] text-stone-100 uppercase">
+                Waterledge
+              </span>
+              <span className="text-[10px] tracking-[0.3em] uppercase text-stone-400 font-medium">
+                Consultancy
+              </span>
+            </div>
           </div>
 
           {/* Desktop Nav Links */}
