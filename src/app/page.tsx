@@ -247,7 +247,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Service 05 - Occupational Hygiene Personal Sampling (Resized to Standard 1-Column Card) */}
+          {/* Service 05 - Occupational Hygiene Personal Sampling */}
           <div className="group p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-6">
@@ -278,7 +278,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Service 06 - Health Risk Assessment (New Card) */}
+          {/* Service 06 - Health Risk Assessment */}
           <div className="group p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-6">
@@ -320,7 +320,7 @@ export default function Home() {
                   className="px-3 py-1.5 bg-[#0c0d0e] border border-stone-800 hover:border-[#d4af37] text-[10px] font-medium tracking-[0.16em] uppercase text-stone-200 hover:text-[#d4af37] transition"
                 >
                   Noise &rarr;
-              </Link>
+                </Link>
                 <Link
                   href="/services/physical-agents-vibration"
                   className="px-3 py-1.5 bg-[#0c0d0e] border border-stone-800 hover:border-[#d4af37] text-[10px] font-medium tracking-[0.16em] uppercase text-stone-200 hover:text-[#d4af37] transition"
@@ -371,12 +371,12 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Credential Badges */}
+            {/* Credential Badges & LinkedIn */}
             <div className="flex flex-wrap gap-2.5">
-              <span className="px-4 py-2 border border-stone-700 text-stone-300 font-mono text-[11px] tracking-wider uppercase">
+              <span className="px-4 py-2 border border-stone-700 text-stone-300 font-mono text-[11px] tracking-wider">
                 MSc Occ. Hyg.
               </span>
-              <span className="px-4 py-2 border border-stone-700 text-stone-300 font-mono text-[11px] tracking-wider uppercase">
+              <span className="px-4 py-2 border border-stone-700 text-stone-300 font-mono text-[11px] tracking-wider">
                 CertOH
               </span>
               <span className="px-4 py-2 border border-stone-700 text-stone-300 font-mono text-[11px] tracking-wider">
@@ -388,6 +388,15 @@ export default function Home() {
               >
                 LFOH
               </span>
+              <a
+                href="https://www.linkedin.com/in/gareth-brock"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 border border-stone-700 hover:border-[#d4af37] bg-[#0c0d0e] text-stone-200 hover:text-[#d4af37] font-mono text-[11px] tracking-wider uppercase transition duration-200 inline-flex items-center gap-1.5"
+                title="Connect with Gareth Brock on LinkedIn"
+              >
+                LinkedIn <span aria-hidden="true">&nearr;</span>
+              </a>
             </div>
           </div>
 
@@ -587,6 +596,196 @@ export default function Home() {
         <div className="h-px bg-stone-800/80 w-full" />
       </div>
 
+      {/* Essential & Useful Links Section */}
+      <section id="resources" className="relative z-10 py-28 px-6 max-w-6xl mx-auto w-full">
+        <div className="max-w-2xl mb-16 space-y-3">
+          <span className="text-[11px] tracking-[0.25em] uppercase text-stone-400 font-medium">
+            Professional &amp; Regulatory Reference
+          </span>
+          <h2 className="text-3xl sm:text-4xl font-serif font-light text-stone-100 tracking-tight">
+            Essential Industry Links
+          </h2>
+          <p className="text-stone-400 text-sm sm:text-base font-light leading-relaxed">
+            Authoritative UK and international occupational hygiene directories, statutory regulatory guidance, and workplace health initiatives.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {/* Link 01: BOHS Directory */}
+          <a
+            href="https://www.bohs.org/find-an-occupational-hygienist/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="font-mono text-[11px] text-[#d4af37] tracking-[0.2em] uppercase">
+                  Chartered Body
+                </span>
+                <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
+                  &nearr;
+                </span>
+              </div>
+              <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
+                BOHS Directory of Consultants
+              </h3>
+              <p className="text-stone-400 text-xs leading-relaxed font-light mb-6">
+                British Occupational Hygiene Society official register for verifying accredited occupational hygiene consultancies and Faculty competencies.
+              </p>
+            </div>
+            <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-stone-400 group-hover:text-[#d4af37] transition">
+              bohs.org &rarr;
+            </span>
+          </a>
+
+          {/* Link 02: IOHA */}
+          <a
+            href="https://www.ioha.net/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="font-mono text-[11px] text-[#d4af37] tracking-[0.2em] uppercase">
+                  Global Federation
+                </span>
+                <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
+                  &nearr;
+                </span>
+              </div>
+              <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
+                International Occupational Hygiene Association (IOHA)
+              </h3>
+              <p className="text-stone-400 text-xs leading-relaxed font-light mb-6">
+                Global umbrella body representing national occupational hygiene associations and internationally recognised certification schemes.
+              </p>
+            </div>
+            <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-stone-400 group-hover:text-[#d4af37] transition">
+              ioha.net &rarr;
+            </span>
+          </a>
+
+          {/* Link 03: BOHS Breathe Freely */}
+          <a
+            href="https://www.breathefreely.org.uk/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="font-mono text-[11px] text-[#d4af37] tracking-[0.2em] uppercase">
+                  Respiratory Health
+                </span>
+                <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
+                  &nearr;
+                </span>
+              </div>
+              <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
+                BOHS Breathe Freely Initiative
+              </h3>
+              <p className="text-stone-400 text-xs leading-relaxed font-light mb-6">
+                Practical industry guidance and exposure control toolkits dedicated to preventing occupational lung disease across construction and manufacturing.
+              </p>
+            </div>
+            <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-stone-400 group-hover:text-[#d4af37] transition">
+              breathefreely.org.uk &rarr;
+            </span>
+          </a>
+
+          {/* Link 04: HSE COSHH & EH40 */}
+          <a
+            href="https://www.hse.gov.uk/coshh/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="font-mono text-[11px] text-[#d4af37] tracking-[0.2em] uppercase">
+                  UK Regulator
+                </span>
+                <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
+                  &nearr;
+                </span>
+              </div>
+              <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
+                HSE COSHH &amp; EH40 Exposure Limits
+              </h3>
+              <p className="text-stone-400 text-xs leading-relaxed font-light mb-6">
+                Health and Safety Executive statutory guidance on hazardous substances, COSHH Essentials control advice, and EH40 Workplace Exposure Limits.
+              </p>
+            </div>
+            <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-stone-400 group-hover:text-[#d4af37] transition">
+              hse.gov.uk/coshh &rarr;
+            </span>
+          </a>
+
+          {/* Link 05: HSE LEV Guidance */}
+          <a
+            href="https://www.hse.gov.uk/lev/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="font-mono text-[11px] text-[#d4af37] tracking-[0.2em] uppercase">
+                  Engineering Control
+                </span>
+                <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
+                  &nearr;
+                </span>
+              </div>
+              <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
+                HSE Local Exhaust Ventilation (HSG258)
+              </h3>
+              <p className="text-stone-400 text-xs leading-relaxed font-light mb-6">
+                Official employer and supplier guidance covering LEV hood design, commissioning benchmarks, and statutory 14-month TExT inspections.
+              </p>
+            </div>
+            <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-stone-400 group-hover:text-[#d4af37] transition">
+              hse.gov.uk/lev &rarr;
+            </span>
+          </a>
+
+          {/* Link 06: UKAS Directory */}
+          <a
+            href="https://www.ukas.com/find-an-organisation/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="font-mono text-[11px] text-[#d4af37] tracking-[0.2em] uppercase">
+                  Laboratory Assurance
+                </span>
+                <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
+                  &nearr;
+                </span>
+              </div>
+              <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
+                UKAS Accredited Laboratories
+              </h3>
+              <p className="text-stone-400 text-xs leading-relaxed font-light mb-6">
+                United Kingdom Accreditation Service register for verifying ISO/IEC 17025 accredited analytical chemistry and biological monitoring labs.
+              </p>
+            </div>
+            <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-stone-400 group-hover:text-[#d4af37] transition">
+              ukas.com &rarr;
+            </span>
+          </a>
+        </div>
+      </section>
+
+      {/* Decorative Hairline Rule */}
+      <div className="max-w-6xl mx-auto w-full px-6">
+        <div className="h-px bg-stone-800/80 w-full" />
+      </div>
+
       {/* Contact Section */}
       <section id="contact" className="relative z-10 py-24 px-6 max-w-4xl mx-auto w-full">
         <div className="text-center mb-12 space-y-3">
@@ -622,6 +821,7 @@ export default function Home() {
             <Link href="/safety-rams" className="hover:text-stone-200 transition">RAMS</Link>
             <Link href="/insurance" className="hover:text-stone-200 transition">Insurance</Link>
             <Link href="/remittance" className="hover:text-stone-200 transition">Remittance</Link>
+            <a href="#resources" className="hover:text-stone-200 transition">Industry Links</a>
           </div>
 
           <p className="text-[11px] text-stone-600 tracking-wider">
