@@ -395,7 +395,7 @@ export default function Home() {
                 className="px-4 py-2 border border-stone-700 hover:border-[#d4af37] bg-[#0c0d0e] text-stone-200 hover:text-[#d4af37] font-mono text-[11px] tracking-wider uppercase transition duration-200 inline-flex items-center gap-1.5"
                 title="Connect with Gareth Brock on LinkedIn"
               >
-                LinkedIn <span aria-hidden="true">&nearr;</span>
+                LinkedIn <span aria-hidden="true">{"\u2197"}</span>
               </a>
             </div>
           </div>
@@ -624,7 +624,7 @@ export default function Home() {
                   Chartered Body
                 </span>
                 <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
-                  &nearr;
+                  {"\u2197"}
                 </span>
               </div>
               <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
@@ -652,7 +652,7 @@ export default function Home() {
                   Global Federation
                 </span>
                 <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
-                  &nearr;
+                  {"\u2197"}
                 </span>
               </div>
               <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
@@ -680,7 +680,7 @@ export default function Home() {
                   Respiratory Health
                 </span>
                 <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
-                  &nearr;
+                  {"\u2197"}
                 </span>
               </div>
               <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
@@ -708,7 +708,7 @@ export default function Home() {
                   UK Regulator
                 </span>
                 <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
-                  &nearr;
+                  {"\u2197"}
                 </span>
               </div>
               <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
@@ -736,7 +736,7 @@ export default function Home() {
                   Engineering Control
                 </span>
                 <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
-                  &nearr;
+                  {"\u2197"}
                 </span>
               </div>
               <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
@@ -764,7 +764,7 @@ export default function Home() {
                   Laboratory Assurance
                 </span>
                 <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
-                  &nearr;
+                  {"\u2197"}
                 </span>
               </div>
               <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
