@@ -74,13 +74,67 @@ export default function Home() {
           <p className="text-lg sm:text-xl text-stone-300 font-serif italic max-w-2xl mx-auto leading-relaxed font-light">
             Occupational hygiene assessments and specialist exposure control applications.
           </p>
+        </div>
 
+        {/* Five Core Principles of Occupational Hygiene */}
+        <div className="max-w-6xl mx-auto my-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 border border-stone-800/80 bg-[#0f1012]/70 divide-y sm:divide-y-0 sm:divide-x divide-stone-800/80">
+            
+            <div className="p-6 text-left space-y-2">
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
+                <span className="text-[#d4af37] mr-2">01</span>Anticipation
+              </div>
+              <p className="text-xs text-stone-400 font-light leading-relaxed">
+                Foreseeing health hazards during process design, substance selection, and operational change.
+              </p>
+            </div>
+
+            <div className="p-6 text-left space-y-2">
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
+                <span className="text-[#d4af37] mr-2">02</span>Recognition
+              </div>
+              <p className="text-xs text-stone-400 font-light leading-relaxed">
+                Identifying chemical, physical, biological, and ergonomic stressors across exposure groups.
+              </p>
+            </div>
+
+            <div className="p-6 text-left space-y-2">
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
+                <span className="text-[#d4af37] mr-2">03</span>Evaluation
+              </div>
+              <p className="text-xs text-stone-400 font-light leading-relaxed">
+                Quantifying personal exposures against EH40 WELs, BS EN 689, and statutory action values.
+              </p>
+            </div>
+
+            <div className="p-6 text-left space-y-2">
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
+                <span className="text-[#d4af37] mr-2">04</span>Control
+              </div>
+              <p className="text-xs text-stone-400 font-light leading-relaxed">
+                Applying the hierarchy of control—from substitution and LEV engineering to safe systems.
+              </p>
+            </div>
+
+            <div className="p-6 text-left space-y-2 sm:col-span-2 lg:col-span-1">
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
+                <span className="text-[#d4af37] mr-2">05</span>Confirmation
+              </div>
+              <p className="text-xs text-stone-400 font-light leading-relaxed">
+                Verifying sustained control efficacy via 14-month TExT, biological monitoring, and review.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <div className="max-w-4xl mx-auto text-center space-y-8">
           <p className="text-sm sm:text-base text-stone-400 max-w-xl mx-auto leading-relaxed font-light tracking-wide">
             Delivering effective workplace exposure evaluations aligned with HSE guidance and British &amp; European Standards. Formal project commissions currently scheduling for 2027.
           </p>
 
           {/* Minimal Action Buttons */}
-          <div className="pt-6 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
               href="#contact"
               className="w-full sm:w-auto px-9 py-4 bg-stone-100 hover:bg-white text-stone-950 font-medium text-xs uppercase tracking-[0.22em] transition duration-200"
