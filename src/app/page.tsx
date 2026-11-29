@@ -734,13 +734,9 @@ export default function Home() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {/* Link 01: BOHS Directory */}
-          <a
-            href="https://www.bohs.org/find-an-occupational-hygienist/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between"
-          >
+          
+          {/* Link 01: BOHS Directories (Consultants & OH Services) */}
+          <div className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-4">
                 <span className="font-mono text-[11px] text-[#d4af37] tracking-[0.2em] uppercase">
@@ -751,16 +747,33 @@ export default function Home() {
                 </span>
               </div>
               <h3 className="text-lg font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
-                BOHS Directory of Consultants
+                BOHS Directory of Consultants &amp; Services
               </h3>
               <p className="text-stone-400 text-xs leading-relaxed font-light mb-6">
-                British Occupational Hygiene Society official register for verifying accredited occupational hygiene consultancies and Faculty competencies.
+                British Occupational Hygiene Society official registers for verifying accredited individual consultants, Faculty competencies, and corporate occupational hygiene service providers.
               </p>
             </div>
-            <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-stone-400 group-hover:text-[#d4af37] transition">
-              bohs.org &rarr;
-            </span>
-          </a>
+            <div className="pt-3 border-t border-stone-800/80 flex flex-col gap-2">
+              <a
+                href="https://www.bohs.org/find-an-occupational-hygienist/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-between font-mono text-[10px] tracking-[0.18em] uppercase text-stone-300 hover:text-[#d4af37] transition"
+              >
+                <span>Individual Consultants</span>
+                <span>bohs.org {"\u2197"}</span>
+              </a>
+              <a
+                href="https://login.bohs.org/BOHS/Membership/2/BOHS/Directory-of-Occupational-Hygiene-Services/DOHSsearch.aspx?hkey=9ebddff5-70b9-455e-b77d-d310c2dcf4b6"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-between font-mono text-[10px] tracking-[0.18em] uppercase text-stone-300 hover:text-[#d4af37] transition"
+              >
+                <span>Directory of OH Services</span>
+                <span>login.bohs.org {"\u2197"}</span>
+              </a>
+            </div>
+          </div>
 
           {/* Link 02: IOHA */}
           <a

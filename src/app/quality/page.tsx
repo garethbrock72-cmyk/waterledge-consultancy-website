@@ -58,7 +58,7 @@ export default function QualityAndStandardsPage() {
       ref: "QMS-01",
       title: "Document & Data Control",
       detail:
-        "Version-controlled survey templates, raw field data logs, and peer-reviewed statutory reporting protocols retained securely for a minimum of 40 years in compliance with COSHH Regulation 9 & 10 record-keeping duties.",
+        "Version-controlled survey templates, raw field data logs, and peer-reviewed (NDA Agreement to satisfy GDPR and client confidentiality) statutory reporting protocols retained securely for a minimum of 40 years in compliance with COSHH Regulation 9 & 10 record-keeping duties.",
     },
     {
       ref: "QMS-02",
@@ -76,7 +76,7 @@ export default function QualityAndStandardsPage() {
       ref: "QMS-04",
       title: "Impartiality & Sole-Principal Governance",
       detail:
-        "Operating as an independent consultancy free from equipment supply or abatement installation conflicts of interest. All control recommendations follow the statutory COSHH Hierarchy of Control.",
+        "Operating as an independent consultancy free from equipment provision bottlenecks and commercial pressure conflict. All control recommendations follow the Hierarchy of Control process.",
     },
   ];
 
