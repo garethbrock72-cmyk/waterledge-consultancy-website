@@ -112,7 +112,7 @@ export default function Home() {
                 Control
               </div>
               <p className="text-xs text-stone-100 font-light leading-relaxed">
-                Apply the hierarchy of control from elimination, substitution, engineering, administrative &amp;PPE.
+                Apply the hierarchy of control from elimination, substitution, engineering, administrative &amp; PPE.
               </p>
             </div>
 
