@@ -277,43 +277,12 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Service 04 - Risk Management */}
+          {/* Service 04 - Occupational Hygiene Personal Sampling */}
           <div className="group p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-6">
                 <span className="font-mono text-xs text-[#d4af37] tracking-[0.2em] uppercase">
-                  04 // Governance
-                </span>
-                <span className="font-mono text-[11px] uppercase tracking-wider text-stone-400 border border-stone-800 px-2.5 py-0.5">
-                  Hierarchy of Control
-                </span>
-              </div>
-              
-              <h3 className="text-2xl font-serif font-light text-stone-100 mb-3 tracking-wide">
-                Risk Management
-              </h3>
-              
-              <p className="text-stone-400 text-sm leading-relaxed font-light mb-8">
-                Strategic application of the occupational hygiene hierarchy of control—delivering chemical and physical risk governance, Safe Systems of Work (SSoW), substitution evaluations, and defensible ALARP verification.
-              </p>
-            </div>
-
-            <div>
-              <Link
-                href="/services/risk-management"
-                className="inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.22em] uppercase text-stone-300 hover:text-[#d4af37] transition"
-              >
-                Explore Risk Governance &rarr;
-              </Link>
-            </div>
-          </div>
-
-          {/* Service 05 - Occupational Hygiene Personal Sampling */}
-          <div className="group p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
-            <div>
-              <div className="flex items-center justify-between mb-6">
-                <span className="font-mono text-xs text-[#d4af37] tracking-[0.2em] uppercase">
-                  05 // Exposure Monitoring
+                  04 // Exposure Monitoring
                 </span>
                 <span className="font-mono text-[11px] uppercase tracking-wider text-stone-400 border border-stone-800 px-2.5 py-0.5">
                   COSHH &bull; CONAWR &bull; BMGV
@@ -339,12 +308,74 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Service 06 - Health Risk Assessment */}
+          {/* Service 05 - Indoor Air Quality Assessment */}
           <div className="group p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-6">
                 <span className="font-mono text-xs text-[#d4af37] tracking-[0.2em] uppercase">
-                  06 // Holistic Appraisal
+                  05 // Indoor Environment
+                </span>
+                <span className="font-mono text-[11px] uppercase tracking-wider text-stone-400 border border-stone-800 px-2.5 py-0.5">
+                  HSG 202 &bull; ISO 16000
+                </span>
+              </div>
+              
+              <h3 className="text-2xl font-serif font-light text-stone-100 mb-3 tracking-wide">
+                Indoor Air Quality Assessment
+              </h3>
+              
+              <p className="text-stone-400 text-sm leading-relaxed font-light mb-8">
+                Diagnostic evaluations of occupied commercial, laboratory, and clean-production spaces—assessing ventilation adequacy (CO&#8322; &amp; air change rates), airborne particulates (PM&#8322;.&#8325; / PM&#8321;&#8320;), TVOCs, thermal comfort, and Sick Building Syndrome stressors.
+              </p>
+            </div>
+
+            <div>
+              <Link
+                href="/services/indoor-air-quality"
+                className="inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.22em] uppercase text-stone-300 hover:text-[#d4af37] transition"
+              >
+                Explore IAQ Assessments &rarr;
+              </Link>
+            </div>
+          </div>
+
+          {/* Service 06 - Ergonomics & Human Factors Assessment */}
+          <div className="group p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
+            <div>
+              <div className="flex items-center justify-between mb-6">
+                <span className="font-mono text-xs text-[#d4af37] tracking-[0.2em] uppercase">
+                  06 // Human Factors
+                </span>
+                <span className="font-mono text-[11px] uppercase tracking-wider text-stone-400 border border-stone-800 px-2.5 py-0.5">
+                  MHOR 1992 &bull; MAC / ART
+                </span>
+              </div>
+              
+              <h3 className="text-2xl font-serif font-light text-stone-100 mb-3 tracking-wide">
+                Ergonomics &amp; Human Factors Assessment
+              </h3>
+              
+              <p className="text-stone-400 text-sm leading-relaxed font-light mb-8">
+                Task-specific musculoskeletal disorder (MSD) risk evaluations applying HSE MAC, ART, and RAPP tools, Display Screen Equipment (DSE) workstation appraisals, manual handling reviews, and human-centred control design.
+              </p>
+            </div>
+
+            <div>
+              <Link
+                href="/services/ergonomics-human-factors"
+                className="inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.22em] uppercase text-stone-300 hover:text-[#d4af37] transition"
+              >
+                Explore Ergonomics &amp; Human Factors &rarr;
+              </Link>
+            </div>
+          </div>
+
+          {/* Service 07 - Health Risk Assessment */}
+          <div className="group p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
+            <div>
+              <div className="flex items-center justify-between mb-6">
+                <span className="font-mono text-xs text-[#d4af37] tracking-[0.2em] uppercase">
+                  07 // Holistic Appraisal
                 </span>
                 <span className="font-mono text-[11px] uppercase tracking-wider text-stone-400 border border-stone-800 px-2.5 py-0.5">
                   MHSWR 1999 &bull; Multi-Agent
@@ -402,66 +433,35 @@ export default function Home() {
                 </Link>
               </div>
             </div>
-          </div> {/* <-- Close Service 06 here */}
-
-          {/* Service 07 - Indoor Air Quality Assessment */}
-          <div className="group p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
-            <div>
-              <div className="flex items-center justify-between mb-6">
-                <span className="font-mono text-xs text-[#d4af37] tracking-[0.2em] uppercase">
-                  07 // Indoor Environment
-                </span>
-                <span className="font-mono text-[11px] uppercase tracking-wider text-stone-400 border border-stone-800 px-2.5 py-0.5">
-                  HSG 202 &bull; ISO 16000
-                </span>
-              </div>
-              
-              <h3 className="text-2xl font-serif font-light text-stone-100 mb-3 tracking-wide">
-                Indoor Air Quality Assessment
-              </h3>
-              
-              <p className="text-stone-400 text-sm leading-relaxed font-light mb-8">
-                Diagnostic evaluations of occupied commercial, laboratory, and clean-production spaces—assessing ventilation adequacy (CO&#8322; &amp; air change rates), airborne particulates (PM&#8322;.&#8325; / PM&#8321;&#8320;), TVOCs, thermal comfort, and Sick Building Syndrome stressors.
-              </p>
-            </div>
-
-            <div>
-              <Link
-                href="/services/indoor-air-quality"
-                className="inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.22em] uppercase text-stone-300 hover:text-[#d4af37] transition"
-              >
-                Explore IAQ Assessments &rarr;
-              </Link>
-            </div>
           </div>
 
-          {/* Service 08 - Ergonomics & Human Factors Assessment */}
+          {/* Service 08 - Risk Management */}
           <div className="group p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-6">
                 <span className="font-mono text-xs text-[#d4af37] tracking-[0.2em] uppercase">
-                  08 // Human Factors
+                  08 // Governance
                 </span>
                 <span className="font-mono text-[11px] uppercase tracking-wider text-stone-400 border border-stone-800 px-2.5 py-0.5">
-                  MHOR 1992 &bull; MAC / ART
+                  Hierarchy of Control
                 </span>
               </div>
               
               <h3 className="text-2xl font-serif font-light text-stone-100 mb-3 tracking-wide">
-                Ergonomics &amp; Human Factors Assessment
+                Risk Management
               </h3>
               
               <p className="text-stone-400 text-sm leading-relaxed font-light mb-8">
-                Task-specific musculoskeletal disorder (MSD) risk evaluations applying HSE MAC, ART, and RAPP tools, Display Screen Equipment (DSE) workstation appraisals, manual handling reviews, and human-centred control design.
+                Strategic application of the occupational hygiene hierarchy of control—delivering chemical and physical risk governance, Safe Systems of Work (SSoW), substitution evaluations, and defensible ALARP verification.
               </p>
             </div>
 
             <div>
               <Link
-                href="/services/ergonomics-human-factors"
+                href="/services/risk-management"
                 className="inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.22em] uppercase text-stone-300 hover:text-[#d4af37] transition"
               >
-                Explore Ergonomics &amp; Human Factors &rarr;
+                Explore Risk Governance &rarr;
               </Link>
             </div>
           </div>
