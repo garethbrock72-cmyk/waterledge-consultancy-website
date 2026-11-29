@@ -492,7 +492,6 @@ export default function HealthRiskAssessmentPage() {
             {/* 05: Ergonomics & Human Factors */}
             <div
               id="ergonomics"
-          
               className="p-8 sm:p-10 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between space-y-8 scroll-mt-32"
             >
               <div className="space-y-4">
@@ -531,10 +530,10 @@ export default function HealthRiskAssessmentPage() {
 
               <div className="pt-4 border-t border-stone-800/80 flex flex-wrap gap-3 items-center justify-between">
                 <Link
-                  href="/services/risk-management"
+                  href="/services/ergonomics-human-factors"
                   className="inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.22em] uppercase text-stone-200 hover:text-[#d4af37] transition"
                 >
-                  Risk Governance &rarr;
+                  Ergonomics &amp; Human Factors Page &rarr;
                 </Link>
                 <span className="font-mono text-[10px] text-stone-500 uppercase">
                   MHOR 1992 &bull; HSG 60 &bull; INDG 171
