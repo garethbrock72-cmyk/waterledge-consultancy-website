@@ -112,7 +112,7 @@ export default function Home() {
                 Control
               </div>
               <p className="text-xs text-stone-100 font-light leading-relaxed">
-                Applying the hierarchy of control—from substitution and LEV engineering to safe systems.
+                Applying the hierarchy of control, from elimination, substitution, engineering, administrative and PPE.
               </p>
             </div>
 
@@ -121,7 +121,7 @@ export default function Home() {
                 Confirmation
               </div>
               <p className="text-xs text-stone-100 font-light leading-relaxed">
-                Verifying sustained control efficacy via 14-month TExT, biological monitoring, and review.
+                Verify sustained control efficacy via inspection, maintenance and re-monitoring exposures.
               </p>
             </div>
 
