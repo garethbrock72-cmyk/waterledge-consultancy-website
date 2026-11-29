@@ -81,47 +81,47 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 border border-stone-800/80 bg-[#0f1012]/70 divide-y sm:divide-y-0 sm:divide-x divide-stone-800/80">
             
             <div className="p-6 text-left space-y-2">
-              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
-                <span className="text-[#d4af37] mr-2">01</span>Anticipation
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#d4af37]">
+                Anticipation
               </div>
-              <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Foreseeing health hazards during process design, substance selection, and operational change. Review new processes, materials and safety data sheets prior to implementation.
+              <p className="text-xs text-stone-100 font-light leading-relaxed">
+                Foreseeing health hazards during process design, substance selection, and operational change.
               </p>
             </div>
 
             <div className="p-6 text-left space-y-2">
-              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
-                <span className="text-[#d4af37] mr-2">02</span>Recognition
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#d4af37]">
+                Recognition
               </div>
-              <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Spot hazards already present in the workplace. Identify chemical, physical, biological, and ergonomic stressors across exposure groups.
+              <p className="text-xs text-stone-100 font-light leading-relaxed">
+                Identifying chemical, physical, biological, and ergonomic stressors across exposure groups.
               </p>
             </div>
 
             <div className="p-6 text-left space-y-2">
-              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
-                <span className="text-[#d4af37] mr-2">03</span>Evaluation
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#d4af37]">
+                Evaluation
               </div>
-              <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Measure or estimate worker exposure and assess risk. Conduct air and biological sampling, measure noise & vibration levels and where applicable, perform exposure modelling at the design stage.
+              <p className="text-xs text-stone-100 font-light leading-relaxed">
+                Quantifying personal exposures against EH40 WELs, BS EN 689, and statutory action values.
               </p>
             </div>
 
             <div className="p-6 text-left space-y-2">
-              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
-                <span className="text-[#d4af37] mr-2">04</span>Control
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#d4af37]">
+                Control
               </div>
-              <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Eliminate or reduce exposure to acceptable levels including ALARP. Apply the hierarchy of control - elimination, substitution, engineering, administrative and personal protective equipment (PPE)
+              <p className="text-xs text-stone-100 font-light leading-relaxed">
+                Applying the hierarchy of control—from substitution and LEV engineering to safe systems.
               </p>
             </div>
 
             <div className="p-6 text-left space-y-2 sm:col-span-2 lg:col-span-1">
-              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-stone-100">
-                <span className="text-[#d4af37] mr-2">05</span>Confirmation
+              <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#d4af37]">
+                Confirmation
               </div>
-              <p className="text-xs text-stone-400 font-light leading-relaxed">
-                Verify that controls work and remain effective over time via ongoing monitoring, maintenance, inspections and operational audit.
+              <p className="text-xs text-stone-100 font-light leading-relaxed">
+                Verifying sustained control efficacy via 14-month TExT, biological monitoring, and review.
               </p>
             </div>
 
