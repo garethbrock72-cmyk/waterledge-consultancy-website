@@ -272,7 +272,80 @@ export default function LEVServicePage() {
             </div>
           </div>
         </section>
+            <div className="h-px bg-stone-800/80 w-full" />
 
+        {/* Section 4: Essential LEV Links */}
+        <section className="space-y-10">
+          <div className="max-w-2xl space-y-2">
+            <span className="font-mono text-xs text-[#d4af37] tracking-[0.2em] uppercase">
+              Regulatory &amp; Technical Reference
+            </span>
+            <h2 className="text-3xl font-serif font-light text-stone-100">
+              Essential LEV Links
+            </h2>
+            <p className="text-stone-400 text-sm font-light leading-relaxed">
+              Authoritative UK regulatory guidance and specialist Local Exhaust Ventilation training and engineering resources.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {/* Link 01: HSE HSG258 */}
+            <a
+              href="https://www.hse.gov.uk/pubns/books/hsg258.htm"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="font-mono text-[11px] text-[#d4af37] tracking-[0.2em] uppercase">
+                    HSE Statutory Guidance
+                  </span>
+                  <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
+                    {"\u2197"}
+                  </span>
+                </div>
+                <h3 className="text-xl font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
+                  HSE HSG258: Controlling Airborne Contaminants at Work
+                </h3>
+                <p className="text-stone-400 text-xs sm:text-sm leading-relaxed font-light mb-6">
+                  Official Health and Safety Executive guide to Local Exhaust Ventilation (LEV)—covering hood selection, commissioning benchmarks, user checks, and statutory 14-month Thorough Examination and Testing (TExT).
+                </p>
+              </div>
+              <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-stone-400 group-hover:text-[#d4af37] transition">
+                hse.gov.uk/pubns/books/hsg258.htm &rarr;
+              </span>
+            </a>
+
+            {/* Link 02: OXYL8 */}
+            <a
+              href="https://www.oxyl8.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group p-8 bg-[#0f1012] border border-stone-800/80 hover:border-[#d4af37]/60 transition duration-300 flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="font-mono text-[11px] text-[#d4af37] tracking-[0.2em] uppercase">
+                    LEV Training &amp; Engineering
+                  </span>
+                  <span className="font-mono text-xs text-stone-500 group-hover:text-[#d4af37] transition">
+                    {"\u2197"}
+                  </span>
+                </div>
+                <h3 className="text-xl font-serif font-light text-stone-100 mb-2 group-hover:text-white transition">
+                  OXYL8 Ltd
+                </h3>
+                <p className="text-stone-400 text-xs sm:text-sm leading-relaxed font-light mb-6">
+                  Specialist LEV consultancy, airflow visualisation resources, and BOHS P601–P604 competency training provider for extraction system design, commissioning, and thorough examination.
+                </p>
+              </div>
+              <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-stone-400 group-hover:text-[#d4af37] transition">
+                oxyl8.com &rarr;
+              </span>
+            </a>
+          </div>
+        </section>
       </main>
 
       {/* Footer */}
