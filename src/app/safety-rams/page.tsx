@@ -3,28 +3,28 @@ import Link from "next/link";
 export default function SafetyRamsPage() {
   const ramsDocuments = [
     {
-      ref: "WL-RAMS-001",
+      ref: "WL-MS-001",
       version: "Rev 1.0 (2027)",
-      title: "Workplace Exposure & Personal Air Monitoring Surveys",
+      title: "General Operational Method Statement",
       scope:
-        "Covers the fitting of personal sampling trains to operatives, static background sampling, pump calibration, handling of chemical absorption media, and non-interference with live machinery.",
-      file: "/documents/WL-RAMS-001-Air-Monitoring.pdf",
+        "Outlines standard safe systems of work for occupational hygiene field surveys, including personal air sampling, LEV thorough examination and testing (TExT), noise and vibration monitoring, instrumentation calibration, and non-interference with client plant.",
+      file: "/documents/Method-Statement.pdf",
     },
     {
-      ref: "WL-RAMS-002",
+      ref: "WL-RA-001",
       version: "Rev 1.0 (2027)",
-      title: "Thorough Examination & Testing (TExT) of Local Exhaust Ventilation (LEV)",
+      title: "General Field Consultancy Risk Assessment",
       scope:
-        "Covers safe access to ductwork test ports, thermal anemometry and Pitot-static traverses, qualitative smoke generation, electrical isolation awareness, and dust/ATEX zone precautions.",
-      file: "/documents/WL-RAMS-002-LEV-Testing.pdf",
+        "Covers baseline workplace hazards encountered during industrial site visits—including hazardous substance exposure, noise, rotating machinery, ductwork access, electrical isolation, and ATEX/DSEAR zones—alongside standard control measures and PPE/RPE specifications.",
+      file: "/documents/Risk-Assessment.pdf",
     },
     {
-      ref: "WL-RAMS-003",
+      ref: "WL-DRA-001",
       version: "Rev 1.0 (2027)",
-      title: "Occupational Noise & Hand-Arm / Whole-Body Vibration Assessments",
+      title: "Pre-Site & Point-of-Work Dynamic Risk Assessment",
       scope:
-        "Covers stand-off Class 1 sound level meter operation, personal noise dosimeter placement, triaxial accelerometer mounting, and maintaining safe exclusion zones around mobile plant and rotating equipment.",
-      file: "/documents/WL-RAMS-003-Noise-Vibration.pdf",
+        "Template checklist completed prior to and upon arrival at site to verify client inductions, Permit-to-Work (PTW) requirements, Lockout/Tagout (LOTO) status, local process changes, and real-time environmental conditions before survey work commences.",
+      file: "/documents/Dynamic-RA.pdf",
     },
   ];
 
@@ -110,7 +110,7 @@ export default function SafetyRamsPage() {
               Baseline RAMS Document Schedule
             </h2>
             <p className="text-stone-400 text-xs sm:text-sm font-light mt-1">
-              Place your finalised PDF files in <code className="text-stone-300">/public/documents/</code> to activate direct downloads.
+              Select any document below to view or download the current PDF release for client health and safety onboarding.
             </p>
           </div>
 
@@ -139,6 +139,8 @@ export default function SafetyRamsPage() {
 
                 <a
                   href={doc.file}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="shrink-0 px-6 py-3 border border-stone-700 hover:border-stone-200 hover:bg-stone-100 hover:text-stone-950 text-stone-200 text-[11px] font-mono uppercase tracking-widest transition"
                 >
                   Download PDF &darr;
