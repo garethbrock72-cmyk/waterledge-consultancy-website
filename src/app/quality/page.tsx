@@ -128,7 +128,9 @@ export default function QualityAndStandardsPage() {
               </p>
             </div>
             <a
-              href="/documents/WL-QMS-001-Quality-Policy.pdf"
+              href="/documents/Quality-Policy.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-block px-5 py-2.5 border border-stone-700 hover:border-[#d4af37] text-stone-200 text-[11px] font-mono uppercase tracking-widest transition"
             >
               Download Quality Policy (PDF) &darr;
