@@ -12,9 +12,12 @@ export async function POST(request: Request) {
       ? `Website Inquiry: ${company} (${name})`
       : `Website Inquiry from ${name}`;
 
-    const data = await resend.emails.send({
+    const recipientEmail =
+      process.env.CONTACT_EMAIL || 'enquiries@waterledgeconsultancy.co.uk';
+
+    const { data, error } = await resend.emails.send({
       from: 'Waterledge Website <website@waterledgeconsultancy.co.uk>',
-      to: process.env.CONTACT_EMAIL as string,
+      to: recipientEmail,
       replyTo: email,
       subject: senderSubject,
       text: `
@@ -30,6 +33,14 @@ Message:
 ${message}
       `,
     });
+
+    if (error) {
+      console.error('Resend API Error:', error);
+      return NextResponse.json(
+        { success: false, error: error.message || 'Failed to send email' },
+        { status: 500 }
+      );
+    }
 
     return NextResponse.json({ success: true, data });
   } catch (error: any) {

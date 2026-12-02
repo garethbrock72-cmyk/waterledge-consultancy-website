@@ -958,11 +958,17 @@ export default function Home() {
             <Link href="/insurance" className="hover:text-stone-200 transition">Insurance</Link>
             <Link href="/remittance" className="hover:text-stone-200 transition">Remittance</Link>
             <a href="#resources" className="hover:text-stone-200 transition">Industry Links</a>
+            <Link href="/privacy" className="hover:text-stone-200 transition">Privacy Notice</Link>
           </div>
 
-          <p className="text-[11px] text-stone-600 tracking-wider">
-            &copy; {new Date().getFullYear()} Waterledge Consultancy. All rights reserved.
-          </p>
+          <div className="space-y-1 text-[11px] text-stone-500 tracking-wider">
+            <p>
+              Waterledge Consultancy is the trading name of Gareth Brock (Sole Trader) &bull; [Your Address] &bull; ICO Reg: [ZBxxxxxx]
+            </p>
+            <p className="text-stone-600">
+              &copy; {new Date().getFullYear()} Waterledge Consultancy. All rights reserved.
+            </p>
+          </div>
         </div>
       </footer>
     </div>
