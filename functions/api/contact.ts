@@ -1,6 +1,7 @@
 interface Env {
   RESEND_API_KEY: string;
   CONTACT_EMAIL_TO?: string;
+  CONTACT_EMAIL?: string;
 }
 
 interface EventContext {
@@ -33,8 +34,10 @@ export const onRequestPost = async (context: EventContext) => {
       );
     }
 
-    // Use environment variable for recipient if configured
-    const recipient = context.env.CONTACT_EMAIL_TO || "onboarding@resend.dev";
+    const recipient =
+      context.env.CONTACT_EMAIL_TO ||
+      context.env.CONTACT_EMAIL ||
+      "enquiries@waterledgeconsultancy.co.uk";
 
     const resendResponse = await fetch("https://api.resend.com/emails", {
       method: "POST",
@@ -43,8 +46,6 @@ export const onRequestPost = async (context: EventContext) => {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        // If domain is verified on Resend, you can change this back to:
-        // "Waterledge Website <contact@waterledgeconsultancy.co.uk>"
         from: "Waterledge Website <contact@waterledgeconsultancy.co.uk>",
         to: [recipient],
         reply_to: email,
