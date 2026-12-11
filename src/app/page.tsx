@@ -130,7 +130,7 @@ export default function Home() {
 
         <div className="max-w-4xl mx-auto text-center space-y-8">
           <p className="text-sm sm:text-base text-stone-400 max-w-xl mx-auto leading-relaxed font-light tracking-wide">
-            Delivering effective workplace exposure evaluations aligned with HSE guidance and British &amp; European Standards. Formal project commissions currently scheduling for 2027.
+            Delivering effective workplace exposure evaluations aligned with BOHS guidance, HSE regulations and British &amp; European Standards. Formal project commissions currently scheduling for 2027.
           </p>
 
           {/* Minimal Action Buttons */}
