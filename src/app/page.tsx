@@ -78,7 +78,7 @@ export default function Home() {
 
         {/* Five Core Principles of Occupational Hygiene */}
         <div className="max-w-6xl mx-auto my-12">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 border border-stone-800/80 bg-[#0f1012]/70 divide-y sm:divide-y-0 sm:divide-x divide-stone-800/80">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
             
             <div className="p-6 text-left space-y-2">
               <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#d4af37]">
