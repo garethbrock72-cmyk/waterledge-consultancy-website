@@ -6,7 +6,7 @@ export default function PrivacyNoticePage() {
       ref: "01",
       title: "Who We Are",
       content:
-        "Waterledge Consultancy is an occupational hygiene practice run by Gareth Brock as a sole trader. Contact: [enquiries@waterledgeconsultancy.co.uk], [Virtual Business / Service Address]. ICO registration number: [ZBxxxxxx].",
+        "Waterledge Consultancy is an occupational hygiene practice run by Gareth Brock as a sole trader. Contact: enquiries@waterledgeconsultancy.co.uk, Waterledge, Cirencester, GL7 7DA. ICO registration number: ZC324665.",
     },
     {
       ref: "02",
@@ -48,7 +48,7 @@ export default function PrivacyNoticePage() {
       ref: "08",
       title: "Complaints",
       content:
-        "If you are unhappy with how I have handled your data, contact me at [enquiries@waterledgeconsultancy.co.uk] and I will acknowledge your complaint within 30 days. You can also complain to the Information Commissioner's Office (ICO) at ico.org.uk or on 0303 123 1113.",
+        "If you are unhappy with how I have handled your data, contact me at enquiries@waterledgeconsultancy.co.uk and I will acknowledge your complaint within 30 days. You can also complain to the Information Commissioner's Office (ICO) at ico.org.uk or on 0303 123 1113.",
     },
   ];
 

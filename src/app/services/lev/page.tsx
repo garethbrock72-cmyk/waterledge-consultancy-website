@@ -346,36 +346,7 @@ export default function LEVServicePage() {
             </a>
           </div>
         </section>
-      </main>
-
-      {/* Footer */}
-      <footer className="relative z-10 border-t border-stone-800/80 bg-[#090a0b] py-12 px-6">
-        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-xs text-stone-500">
-          <p className="font-serif tracking-widest text-stone-300 uppercase">
-            Waterledge Consultancy
-          </p>
-          <div className="flex flex-wrap gap-6 text-[11px] uppercase tracking-widest text-stone-400">
-            <Link href="/#services" className="hover:text-stone-200 transition">
-              All Services
-            </Link>
-            <Link href="/services/health-risk-assessment" className="hover:text-stone-200 transition">
-              Health Risk Assessment
-            </Link>
-            <Link href="/services/coshh-exposure-assessment" className="hover:text-stone-200 transition">
-              COSHH
-            </Link>
-            <Link href="/services/personal-sampling" className="hover:text-stone-200 transition">
-              Personal Sampling
-            </Link>
-            <Link href="/services/risk-management" className="hover:text-stone-200 transition">
-              Risk Management
-            </Link>
-          </div>
-          <p className="text-[11px] text-stone-600">
-            &copy; {new Date().getFullYear()} Waterledge Consultancy
-          </p>
-        </div>
-      </footer>
+      </main>      
     </div>
   );
 }

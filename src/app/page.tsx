@@ -936,41 +936,7 @@ export default function Home() {
           </p>
         </div>
         <ContactForm />
-      </section>
-
-      {/* Footer */}
-      <footer className="relative z-10 border-t border-stone-800/80 bg-[#090a0b] py-16 px-6">
-        <div className="max-w-6xl mx-auto flex flex-col items-center justify-center gap-8 text-center">
-          <div className="space-y-1">
-            <p className="font-serif text-lg font-light tracking-widest text-stone-200 uppercase">
-              Waterledge Consultancy
-            </p>
-            <p className="text-stone-500 text-xs tracking-widest uppercase font-light">
-              Occupational Hygiene &bull; Exposure Control &bull; Workplace Health
-            </p>
-          </div>
-          
-          <div className="flex flex-wrap items-center justify-center gap-8 text-[11px] font-medium tracking-[0.25em] uppercase text-stone-400">
-            <a href="#services" className="hover:text-stone-200 transition">Services</a>
-            <a href="#about" className="hover:text-stone-200 transition">Qualifications</a>
-            <Link href="/quality" className="hover:text-stone-200 transition">Quality &amp; Standards</Link>
-            <Link href="/safety-rams" className="hover:text-stone-200 transition">RAMS</Link>
-            <Link href="/insurance" className="hover:text-stone-200 transition">Insurance</Link>
-            <Link href="/remittance" className="hover:text-stone-200 transition">Remittance</Link>
-            <a href="#resources" className="hover:text-stone-200 transition">Industry Links</a>
-            <Link href="/privacy" className="hover:text-stone-200 transition">Privacy Notice</Link>
-          </div>
-
-          <div className="space-y-1 text-[11px] text-stone-500 tracking-wider">
-            <p>
-              Waterledge Consultancy is the trading name of Gareth Brock (Sole Trader) &bull; [Your Address] &bull; ICO Reg: [ZBxxxxxx]
-            </p>
-            <p className="text-stone-600">
-              &copy; {new Date().getFullYear()} Waterledge Consultancy. All rights reserved.
-            </p>
-          </div>
-        </div>
-      </footer>
+      </section>      
     </div>
   );
 }
