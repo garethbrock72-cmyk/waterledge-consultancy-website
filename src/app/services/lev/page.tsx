@@ -95,14 +95,14 @@ export default function LEVServicePage() {
               Engineering Control Comparison: Volatile Vapour Release from Small-Scale Mixing
             </h2>
             <p className="text-stone-400 text-sm sm:text-base font-light leading-relaxed">
-              Comparing a theoretical concept for effective Local Exhaust Ventilation (LEV) control of volatile vapour release against a similar but ineffective design. All LEV systems require expert engineering design input and tailored aerodynamic evaluation.
+              Comparing COSHH Control Approach 3 closed-vessel containment against an ineffective overhead canopy hood over an open mixing drum. All LEV systems require expert engineering design input and tailored aerodynamic evaluation.
             </p>
           </div>
 
           {/* Comparative Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             
-            {/* Card 1: Good Control (Rim-Slot Hood) */}
+            {/* Card 1: Good Control (Closed-Vessel Containment) */}
             <div className="border border-[#415a69]/60 bg-[#0f1012] p-6 sm:p-8 flex flex-col justify-between shadow-2xl">
               <div>
                 <div className="flex items-center justify-between mb-4">
@@ -110,21 +110,21 @@ export default function LEVServicePage() {
                     Good Control
                   </span>
                   <span className="text-xs font-mono text-stone-400">
-                    Fig. 01 &mdash; Source Capture
+                    Fig. 01 &mdash; COSHH Control Approach 3
                   </span>
                 </div>
                 <h3 className="text-2xl font-serif font-light text-stone-100">
-                  Rim-Slot Hood &amp; Mechanical Agitation
+                  Closed-Vessel Containment &amp; Headspace LEV
                 </h3>
                 <p className="text-sm text-stone-400 font-light mt-2 mb-6 leading-relaxed">
-                  Enclosing rim-slot hood with increased freeboard height to minimise cross-draught disturbance to contain and capture vapour laterally before it rises.
+                  Clamped, gasketed containment lid with an airtight mechanical shaft seal gland and dedicated negative-pressure headspace extraction to capture volatile vapours at source.
                 </p>
               </div>
 
               <div className="relative aspect-square w-full overflow-hidden border border-stone-800 bg-[#0c0d0e]">
                 <Image
                   src="/coshh-exposure-assessment.webp"
-                  alt="Compliant Rim Slot Hood Extraction"
+                  alt="Best practice COSHH Control Approach 3 closed-vessel containment with clamped lid, shaft seal gland, and negative-pressure headspace extraction"
                   fill
                   className="object-contain"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -134,18 +134,18 @@ export default function LEVServicePage() {
 
               <ul className="mt-6 space-y-2 text-xs text-stone-300 font-mono">
                 <li className="flex items-center gap-2.5">
-                  <span className="text-emerald-400">✓</span> Effective containment and inward capture velocity at source
+                  <span className="text-emerald-400">✓</span> Sealed containment lid and shaft gland prevent fugitive vapour escape
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <span className="text-emerald-400">✓</span> Operator breathing zone protected from rising vapour path
+                  <span className="text-emerald-400">✓</span> Negative-pressure headspace extraction verified by differential pressure gauge
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <span className="text-emerald-400">✓</span> Automated stirrer prevents manual leaning over open vessel
+                  <span className="text-emerald-400">✓</span> Operator breathing zone isolated and backed by PAPR RPE and biological monitoring
                 </li>
               </ul>
             </div>
 
-            {/* Card 2: Poor Control Example */}
+            {/* Card 2: Poor Control (Overhead Canopy Hood) */}
             <div className="border border-rose-950/60 bg-[#0f1012] p-6 sm:p-8 flex flex-col justify-between shadow-2xl">
               <div>
                 <div className="flex items-center justify-between mb-4">
@@ -157,17 +157,17 @@ export default function LEVServicePage() {
                   </span>
                 </div>
                 <h3 className="text-2xl font-serif font-light text-stone-100">
-                  Ineffective Rim Slot Extraction
+                  Overhead Canopy Hood Over Open Drum
                 </h3>
                 <p className="text-sm text-stone-400 font-light mt-2 mb-6 leading-relaxed">
-                  Rim slot design flaws leading to fugitive solvent vapour release and risk of entering the operator&apos;s breathing zone.
+                  Classic HSG 258 hood selection failure: an overhead canopy pulls hazardous vapour straight up through the operator&apos;s breathing zone while weak capture distance allows fugitive escape.
                 </p>
               </div>
 
               <div className="relative aspect-square w-full overflow-hidden border border-stone-800 bg-[#0c0d0e]">
                 <Image
                   src="/coshh-poor-practice-canopy.webp"
-                  alt="Ineffective hood extraction example"
+                  alt="Poor exposure control showing an ineffective overhead canopy hood pulling hazardous vapour through a bearded operator's breathing zone"
                   fill
                   className="object-contain"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -176,18 +176,28 @@ export default function LEVServicePage() {
 
               <ul className="mt-6 space-y-2 text-xs text-stone-300 font-mono">
                 <li className="flex items-center gap-2.5">
-                  <span className="text-rose-400">&#10005;</span> Fugitive loss of vapour control due to cross-draughts
+                  <span className="text-rose-400">&#10005;</span> Canopy airflow draws hazardous vapour directly through operator breathing zone
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <span className="text-rose-400">&#10005;</span> Contaminant plume may enter operative breathing zone
+                  <span className="text-rose-400">&#10005;</span> Excessive capture distance allows fugitive vapour to disperse into the workplace
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <span className="text-rose-400">&#10005;</span> Over-reliance on RPE which fails to danger condition
+                  <span className="text-rose-400">&#10005;</span> Unsuitable tight-fitting RPE for isocyanates, further compromised by facial hair
                 </li>
               </ul>
             </div>
 
           </div>
+
+          {/* DSEAR / ATEX Technical Note */}
+          <aside className="border border-stone-800/80 border-l-2 border-l-[#d4af37] bg-[#0f1012] px-6 py-4 text-xs sm:text-sm leading-relaxed text-stone-400 font-light">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#d4af37]">
+              DSEAR / ATEX Note:{" "}
+            </span>
+            Where flammable solvents are present, closed-vessel containment and
+            LEV must also be assessed under DSEAR 2002 (including ATEX/UKEX-rated
+            mixing and extraction equipment, LEL dilution, and static earthing).
+          </aside>
         </section>
 
         <div className="h-px bg-stone-800/80 w-full" />
